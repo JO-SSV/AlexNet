@@ -1,0 +1,8 @@
+# Ignore macOS metadata files
+.DS_Store
+
+# Ignore PyTorch model weights
+*.pt
+
+# Ignore dataset root folder and all its contents
+.root/
